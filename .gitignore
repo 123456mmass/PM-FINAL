@@ -1,0 +1,65 @@
+# === Python ===
+.venv/
+backend/.venv/
+__pycache__/
+backend/__pycache__/
+*.pyc
+*.pyo
+
+# === Node / Next.js ===
+node_modules/
+frontend/node_modules/
+.next/
+frontend/.next/
+
+# === Build Outputs ===
+frontend/out/
+frontend/dist/
+backend/dist/
+backend/build/
+build/
+dist/
+*.exe
+
+# === Rust Build Artifacts ===
+backend/pm2000_core/target/
+backend/pm2000_core/cargo_errors.*
+backend/pm2000_core/cargo_output.*
+backend/pm2000_core/cargo_json.*
+
+# === Compiled Binaries (generated - do not commit) ===
+*.pyd
+*.dll
+*.so
+*.dylib
+
+# === Environment Files ===
+frontend/.env
+frontend/.env.local
+frontend/.env.development
+frontend/.env.production
+backend/.env
+backend/.env.local
+!frontend/.env.example
+!backend/.env.example
+
+# === Data / Logs / Backups ===
+*.csv
+*.zip
+*.pkl
+*.log
+
+# === Config (generated per-machine) ===
+energy_config.json
+
+# === OS / IDE ===
+.DS_Store
+Thumbs.db
+__codex_root_test.tmp
+
+# === Misc ===
+backup.ps1
+install_uv.ps1
+*.md
+!README.md
+!README-WINDOWS.md
